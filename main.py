@@ -1,7 +1,7 @@
 import sys
 
-from PyQt5.QtWidgets import QApplication, QMainWindow, QTabWidget
-
+from PyQt5.QtWidgets import QApplication, QMainWindow, QTabWidget, QLabel
+from PyQt5.QtCore import Qt
 from chart_tab import ChartTab
 from input_tab import InputTab
 
