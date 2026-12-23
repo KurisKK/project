@@ -15,6 +15,10 @@ class MainWindow(QMainWindow):
         tabs.addTab(ChartTab(), 'Диаграмма')
         self.setCentralWidget(tabs)
 
+        self.name_label = QLabel("Разработчик: Кащенко К.В.")
+        self.name_label.setAlignment(Qt.AlignCenter)
+        self.statusBar().addPermanentWidget(self.name_label)
+
 if __name__ == '__main__':
     app = QApplication(sys.argv)
     w = MainWindow()
