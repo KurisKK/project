@@ -25,9 +25,9 @@ pytest >= 7.0 (для запуска тестов)
 bash
 git clone https://github.com/KurisKK/project.git
 cd project
-python -m venv .venv
-.venv\Scripts\activate        # Windows
-source .venv/bin/activate     # Linux / macOS
+python -m my_venv .my_venv
+.my_venv\Scripts\activate        # Windows
+source .my_venv/bin/activate     # Linux / macOS
 pip install -r requirements.txt
 python main.py
 
