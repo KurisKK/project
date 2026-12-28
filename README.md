@@ -23,13 +23,14 @@ pytest >= 7.0 (для запуска тестов)
 
 ## Установка и запуск
 bash
-git clone https://github.com/kuzbroga/Proba2.git
-cd Proba2
+git clone https://github.com/KurisKK/project.git
+cd project
 python -m venv .venv
 .venv\Scripts\activate        # Windows
 source .venv/bin/activate     # Linux / macOS
 pip install -r requirements.txt
 python main.py
+
 ## Тесты
 bash
 pytest -v
